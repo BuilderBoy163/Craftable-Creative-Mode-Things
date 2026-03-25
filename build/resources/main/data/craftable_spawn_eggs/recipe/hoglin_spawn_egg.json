@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DTD",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:crimson_roots",
+    "T": "minecraft:totem_of_undying",
+    "S": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "minecraft:hoglin_spawn_egg",
+    "count": 1
+  }
+}

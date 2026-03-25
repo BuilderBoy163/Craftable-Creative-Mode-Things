@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DTD",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:poisonous_potato",
+    "T": "minecraft:totem_of_undying",
+    "S": "minecraft:skeleton_spawn_egg"
+  },
+  "result": {
+    "id": "minecraft:bogged_spawn_egg",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DTD",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:glass_bottle",
+    "T": "minecraft:totem_of_undying",
+    "S": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "minecraft:witch_spawn_egg",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DTD",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:raw_cod",
+    "T": "minecraft:totem_of_undying",
+    "S": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "minecraft:cat_spawn_egg",
+    "count": 1
+  }
+}

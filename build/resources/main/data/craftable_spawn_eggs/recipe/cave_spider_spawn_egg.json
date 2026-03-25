@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DTD",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:fermented_spider_eye",
+    "T": "minecraft:totem_of_undying",
+    "S": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "minecraft:cave_spider_spawn_egg",
+    "count": 1
+  }
+}

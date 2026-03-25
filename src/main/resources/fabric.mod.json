@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "craftable_spawn_eggs",
+	"version": "1.0.0",
+	"name": "Craftable Spawn Eggs",
+	"description": "Adds crafting recipes for spawn eggs using mob drops, nether star, and totem of undying.",
+	"authors": [
+		"Kova"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/craftable_spawn_eggs/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.kova.craftablespawneggs.CraftableSpawnEggs"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.16.7",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

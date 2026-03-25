@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DTD",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:moss_block",
+    "T": "minecraft:totem_of_undying",
+    "S": "minecraft:villager_spawn_egg"
+  },
+  "result": {
+    "id": "minecraft:wandering_trader_spawn_egg",
+    "count": 1
+  }
+}

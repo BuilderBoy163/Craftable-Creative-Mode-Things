@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DTD",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:coal",
+    "T": "minecraft:totem_of_undying",
+    "S": "minecraft:skeleton_spawn_egg"
+  },
+  "result": {
+    "id": "minecraft:wither_skeleton_spawn_egg",
+    "count": 1
+  }
+}
